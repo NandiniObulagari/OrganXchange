@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+      integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"
+      integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV"
+      crossorigin="anonymous"
+    ></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Stories - Organ Donation Success</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="successstories.css">
+    <script src="languageSwitcher.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+    <div>
+      <img src="image.png" class="image" />
+    </div>
+    <div class="nav-heading d-flex flex-row justify-content-center" data-translate="welcome_message">
+      OrganXchange
+    </div>
+    <ul class="nav-links">
+      <li><a href="homepage.html" data-translate="home">Home</a></li>
+      <li><a href="aboutus.html" data-translate="about_us">About</a></li>
+      <li><a href="faqs.html" data-translate="faqs">FAQs</a></li>
+      <li><a href="contact.html" data-translate="contact_us">Contact</a></li>
+      <li><a href="legalinformation.html" data-translate="legal_information">Legal Information</a></li>
+      <li><a href="register.html" data-translate="register">Register</a></li>
+    </ul>
+    <select id="languageSwitcher" onchange="changeLanguage()">
+      <option value="en" data-translate="english">English</option>
+      <option value="te" data-translate="telugu">Telugu</option>
+      <option value="hi" data-translate="hindi">Hindi</option>
+      <option value="ta" data-translate="tamil">Tamil</option>
+      <option value="kn" data-translate="kannada">Kannada</option>
+      <option value="ml" data-translate="malayalam">Malayalam</option>
+    </select>
+  </nav>
+
+    <main>
+        <!-- Popup Video Section -->
+        <section id="video-gallery" class="d-flex flex-row justify-content-center" data-translate="video_gallery_section_title">
+            <h2 data-translate="organ_donation_awareness_videos">Organ Donation Awareness Videos</h2>
+            <p data-translate="life_shared_is_life_saved">Life shared is life saved</p>
+            <div class="gallery">
+                <div class="thumbnail" onclick="openLightbox('video1.mp4')">
+                    <img src="img_1.jpg" alt="Organ Donation: Life Beyond Life" class="imagee">
+                    <div class="play-icon"><i class="fa-solid fa-circle-play"></i></div>
+                </div>
+                <div class="thumbnail" onclick="openLightbox('video2.mp4')">
+                    <img src="/img2.jpg" alt="Video 2" class="imagee">
+                    <div class="play-icon"><i class="fa-solid fa-circle-play"></i></div>
+                </div>
+                <div class="thumbnail" onclick="openLightbox('video3.mp4')">
+                    <img src="/img3.jpg" alt="Video 3" class="imagee">
+                    <div class="play-icon"><i class="fa-solid fa-circle-play"></i></div>
+                </div>
+            </div>
+        
+            <div id="lightbox" class="lightbox">
+                <span class="close-btn" onclick="closeLightbox()" data-translate="close_video">×</span>
+                <video id="lightbox-video" controls>
+                    <source src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+    
+        <!-- Stories Section -->
+        <div class="story-section">
+            <section id="Adrianne" class="person-story">
+                <img src="Adrianne.jpg" alt="Adrianne">
+                <div class="story-content">
+                    <h3 data-translate="adrianne_story_title">Adrianne</h3>
+                    <p data-translate="adrianne_story_text">"Just before starting her sophomore year of high school, Adrianne was diagnosed with restrictive cardiomyopathy, a rare heart condition typically seen in infants or the elderly. At just 15, her heart wasn't pumping blood properly. While she had to stop playing sports and take medication, she didn’t realize the seriousness of her condition until a second opinion in Boston revealed she would eventually need a heart transplant.
+
+                        Years later, at 23, a routine checkup revealed her heart’s condition had worsened, and she was admitted to the hospital. After a month, she received a heart transplant just before Christmas in 2016, thanks to a donor named Lauren, a Pennsylvania teenager. Adrianne feels a deep connection to her donor and often reflects on how her life is a continuation of Lauren's gift.
+                        
+                        Since then, Adrianne has dedicated her life to organ donation advocacy, working as an internal quality auditor at HonorBridge, an organ procurement organization in North Carolina. She encourages others to sign up as organ donors, knowing firsthand how it can transform lives.."</p>
+                </div>
+            </section>
+            <section id="Amelia" class="person-story">
+                <img src="/Amelia.jpg" alt="Amelia">
+                <div class="story-content">
+                    <h3 data-translate="amelia_story_title">Amelia</h3>
+                    <p data-translate="amelia_story_text">“Amelia, a determined young woman, faced illness throughout high school but kept her symptoms of liver disease a secret, focusing on her dream of attending the University of Kentucky. Just before starting college, her condition worsened, and she was diagnosed with cirrhosis. Despite her doctors' doubts, she began her studies and was placed on the organ transplant waiting list.
+
+                        Amelia continued her education, even while fearing she wouldn’t survive to graduate. After four-and-a-half years of waiting, she finally received a liver transplant just in time. Amelia expressed deep gratitude to her donor’s family, acknowledging the profound impact of their generosity. She connected with her donor’s mother, who shared that her son had always been a helpful person. Amelia’s story highlights the life-changing power of organ donation, and she remains forever grateful to the donor family..”</p>
+                </div>
+            </section>
+            <section id="Nicholas" class="person-story">
+                <img src="/Nicholas.jpg"  alt="Nicholas">
+                <div class="story-content">
+                    <h3 data-translate="nicholas_story_title">Nicholas</h3>
+                    <p data-translate="nicholas_story_text">“Nicholas, an active boy who loves riding his bike, playing soccer, and swimming, owes his life to a liver transplant. At just 8 weeks old, he was diagnosed with biliary atresia, a severe liver condition. Thanks to a life-saving liver transplant from a 6-year-old donor, Nicholas received the gift of life at just 4 months old.
+
+                        His mother, Heather, is deeply involved in advocating for organ donation and volunteers with LifeGift, an organ procurement organization in Houston. Together, they played a role in the passage of the Uniform Anatomical Gift Act in Texas, which was signed into law in 2006. Their story demonstrates the life-saving impact of organ transplants and the generosity of donor families..”</p>
+                </div>
+            </section>
+            <section id="Linda" class="person-story">
+                <img src="/Linda.jpg"  alt="Linda">
+                <div class="story-content">
+                    <h3 data-translate="linda_story_title">Linda</h3>
+                    <p data-translate="linda_story_text">“Linda, a kidney transplant recipient, spoke at a National Donor Recognition Ceremony in Washington, DC, representing not only herself but also 10 family members who have needed kidney transplants. She is president of a chapter of the Transplant Recipients International Organization and a successful CPA with her own business.
+
+                        Linda and her sister have participated in the Cannonball One Lap of America, an 8-day, 5,000-mile driving competition, promoting organ donation awareness with their Porsche covered in donation decals. During one race, her sister was on the kidney transplant waiting list, but they would have rushed to the transplant center if needed. Despite car trouble and finishing last one year, Linda focuses on raising awareness, not winning. The following year, her sister returned to the race after receiving a new kidney, and together they continue to spread the message of the importance of organ and tissue donation. For Linda, every day is a celebration of life..”</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="success_stories.js"></script>
+</body>
+</html>

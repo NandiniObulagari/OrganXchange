@@ -1,0 +1,180 @@
+*{
+    margin: 0px;
+    padding:0px;
+
+}
+
+body {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+    padding-top: 0vh;
+    background-color: #f4f4f4;
+    color: #333;
+}
+.navbar {
+    background-color: #32aced;
+    overflow: hidden;
+    padding: 10px;
+  }
+  
+  .nav-heading {
+    text-align: center;
+    font-family: "Bree Serif";
+    font-size: 40px;
+    color: #ffffffe7;
+  }
+  .nav-links {
+    list-style: none;
+    float: right;
+    margin: 0;
+    padding: 0;
+  }
+  .nav-links li {
+    display: inline;
+  }
+  .nav-links li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 20px;
+    display: inline-block;
+  }
+  
+  .nav-links li a:hover {
+    background-color: #575757;
+  }
+
+  .main{
+    margin-top:70px;
+  }
+  .image {
+    height: 85px;
+    width: 85px;
+    left:0px;
+  }
+  #languageSwitcher{
+    /* position: absolute;
+    right:0px;
+    top:8.5rem; */
+    background-color: transparent;
+    border:1px solid white;
+    border-radius: 5px;
+    color:white;
+    
+  
+  } 
+  #languageSwitcher:active{
+    border:1px solid white;
+  }
+  #languageSwitcher::after {
+    content: "▼"; /* Arrow symbol */
+    color: white;
+    padding-left: 5px;
+}
+
+/* Styling for the options */
+#languageSwitcher option {
+    background-color: white; /* Background color for options */
+    color: black; /* Text color for options */
+}
+header {
+    background-color:#32aced;
+    width:100%;
+    color: white;
+    padding: 5px;
+    text-align: center;
+    /* position:fixed; */
+    top:0; 
+   
+    
+
+}
+p{
+  font-size: 15px;
+}
+
+section {
+    margin: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.team-members {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.team-member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: 20px;
+}
+
+.team-member img {
+  border-radius: 50%;
+  border:5px solid rgb(57,52,80);
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.team-member h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #333;
+}
+h2 {
+    color: #52a4ce;
+}
+
+/* .team-member {
+    display: inline-block;
+    margin: 10px;
+    text-align: center;
+}
+
+.team-member img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+} */
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #32aced;
+    color: white;
+    position: static;
+    width: 100%;
+    bottom: 0;
+}
+.team{
+    display:flex;
+    flex-wrap: wrap;
+    height:300px;
+    width:100%;
+    
+
+}
+/* .team-member{
+    border-radius: 5rem;
+    border:5px solid rgb(57, 52, 80);
+    height:160px;
+    width:160px;
+    margin:1rem;
+
+} */
+
+#meet_text
+{
+    margin: 10px;
+    
+}
+pre{
+    font-family: Verdana, Geneva, Tahoma, sans-serif ;
+}

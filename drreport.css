@@ -1,0 +1,123 @@
+/* General form styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    height: 100%;
+    overflow-y: auto; /* Enable vertical scrolling */
+}
+
+body {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.69), rgba(0, 0, 0, 0.69)), url("/bc_drreport.png");
+    background-size: cover;
+    display: grid;
+    place-items: center; /* Centers content horizontally and vertically */
+    grid-template-rows: auto 1fr; /* The first row is for h1, second row for the form */
+    min-height: 100vh; /* Ensures content can grow beyond viewport */
+    width: 100%;
+    margin: 0; /* Removes any default margin */
+    padding: 20px; /* Adds padding for scroll area */
+}
+
+h1 {
+    color: #f4f4f4;
+    font-size: 45px;
+    text-align: center; /* Ensures h1 is centered */
+    grid-row: 1; /* Makes sure the h1 is in the first row */
+}
+
+form {
+    color: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    border: 1px solid #0d181ecc;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: rgba(60, 60, 60, 0.637);
+    grid-row: 2; /* Makes sure the form is below the h1 */
+}
+
+/* Form group styling */
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    color: white;
+    background-color: #0d181ecc;
+    border: 1px solid grey;
+}
+
+input[type="text"],
+textarea {
+    color: white;
+    background-color: #0d181ecc;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid grey;
+    border-radius: 4px;
+}
+
+/* Checkbox container for two rows */
+.checkbox-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.checkbox-container label {
+    display: flex;
+    align-items: center;
+    width: 45%; /* Adjusts to fit two columns */
+}
+
+/* Checkbox action buttons */
+.checkbox-actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.checkbox-actions button {
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #f0f0f0;
+}
+
+.checkbox-actions button:hover {
+    background-color: #ddd;
+}
+
+/* Submit button styling */
+input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #32aced;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #32aced;
+}
+
+#result {
+    color: white;
+    font-size: larger;
+}
